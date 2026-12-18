@@ -4,7 +4,7 @@ const allPokemons = require("../../data/pokemon.json");
 
 const insertAllPokemons = async () => {
   try {
-    await mongoose.connect("mongodb://localhost:27017/pokemon");
+    await mongoose.connect("mongodb://localhost:27017/pokemondb");
 
     await Pokemon.create(allPokemons);
 
